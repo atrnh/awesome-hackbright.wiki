@@ -7,4 +7,4 @@ At least, not in an official capacity 🤗
 1. Fork, branch, push, [pull request](https://github.com/atrnh/awesome-hackbright/pulls)
 1. Celebrate! 🎉 
 
-### <a href="#">Check out our amazing contributors.</a>
+### <a href="https://github.com/atrnh/awesome-hackbright/wiki/Contributors">Check out our amazing contributors.</a>
