@@ -1,0 +1,2 @@
+- Ashley Trinh \[[homepage](https://imsca.red)\]
+- [Add your name to this list](https://github.com/atrnh/awesome-hackbright/wiki#how-to-contribute)
